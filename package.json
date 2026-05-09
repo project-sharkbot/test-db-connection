@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "check-db": "node check-db.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "1.14.3",
+    "@grpc/proto-loader": "0.8.0",
+    "express": "5.2.1",
+    "pg": "8.20.0",
+    "redis": "5.11.0"
+  }
+}
